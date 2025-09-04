@@ -6,3 +6,5 @@ plt.plot(x, np.sin(x))
 plt.show()
 
 print("I am making an update!")
+
+print("I am making another update!")
